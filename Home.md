@@ -6,4 +6,6 @@ PCAParse - is a simple **console** PCAP file parser. Since there is a plenty of 
 * offline or near realtime?
 * your traffic rate is high enough, but you have no money for normal traffic analizer?
 
-In these cases to get traffic details you'll just need a collector, which can store traffic info as a PCAP file (e. g. sflowtool) and pcaparse.
+In these cases to get traffic details you'll just need a collector, which can store traffic info as a PCAP file (e. g. tcpdump, sflowtool etc.) and pcaparse.
+## Collecting traffic data
+## Using pcaparse
